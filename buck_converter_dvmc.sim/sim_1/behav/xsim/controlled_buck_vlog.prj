@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../buck_converter_dvmc.srcs/sources_1/new/Buck.v" \
+"../../../../buck_converter_dvmc.srcs/sources_1/new/capacitor_dynamics.v" \
+"../../../../buck_converter_dvmc.srcs/sources_1/new/clock_generator.v" \
+"../../../../buck_converter_dvmc.srcs/sources_1/new/digital_PID_controller.v" \
+"../../../../buck_converter_dvmc.srcs/sources_1/new/inductor_dynamics.v" \
+"../../../../buck_converter_dvmc.srcs/sources_1/new/main_block.v" \
+"../../../../buck_converter_dvmc.srcs/sources_1/new/saturate.v" \
+"../../../../buck_converter_dvmc.srcs/sources_1/new/switch_dynamics.v" \
+"../../../../buck_converter_dvmc.srcs/sources_1/new/controller_buck.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,15 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/Buck.v,1746266886,verilog,,C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/capacitor_dynamics.v,,Buck,,,,,,,,
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/PWM_generator.v,1746263311,verilog,,C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/capacitor_dynamics.v,,PWM_generator,,,,,,,,
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/capacitor_dynamics.v,1746266936,verilog,,C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/clock_generator.v,,capacitor_dynamics,,,,,,,,
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/clock_generator.v,1746263239,verilog,,C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/digital_PID_controller.v,,clock_generator,,,,,,,,
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/controller_buck.v,1746217028,verilog,,,,controlled_buck,,,,,,,,
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/digital_PID_controller.v,1746264158,verilog,,C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/inductor_dynamics.v,,digital_PID_controller,,,,,,,,
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/inductor_dynamics.v,1746217279,verilog,,C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/main_block.v,,inductor_dynamics,,,,,,,,
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/main_block.v,1746216986,verilog,,C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/saturate.v,,main_block,,,,,,,,
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/saturate.v,1746217353,verilog,,C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/switch_dynamics.v,,saturate,,,,,,,,
+C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/switch_dynamics.v,1746217297,verilog,,C:/Users/ASUS/EDIP verilog/Digital_vmc/buck_converter_dvmc/buck_converter_dvmc.srcs/sources_1/new/controller_buck.v,,switch_dynamics,,,,,,,,

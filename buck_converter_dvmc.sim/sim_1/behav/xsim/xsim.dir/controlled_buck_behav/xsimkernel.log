@@ -1,0 +1,4 @@
+Running: xsim.dir/controlled_buck_behav/xsimk.exe -simmode gui -wdb controlled_buck_behav.wdb -simrunnum 0 -socket 57496
+Design successfully loaded
+Design Loading Memory Usage: 28580 KB (Peak: 28580 KB)
+Design Loading CPU Usage: 718 ms
