@@ -57,7 +57,3 @@ This project builds a **digital twin of a 10 V → 4 V synchronous buck converte
 * High-frequency, low-ripple regulated power supplies
 
 ---
-
-
-
-Do you want me to also add a **high-level block diagram sketch** (digital twin model → PID → FPGA → buck converter) that you can drop directly into the README for visualization?
